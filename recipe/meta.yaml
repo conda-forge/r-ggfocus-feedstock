@@ -3,7 +3,7 @@
 
 package:
   name: r-ggfocus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 64c8e4ee105d9cc90b728a53b8a04ea97959d4303459c5aefdf5182be85ba6d8
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
